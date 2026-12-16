@@ -1,0 +1,21 @@
+{
+  "name": "zakurad_module",
+  "display_name": "Zcash Zakura Node (local)",
+  "version": "0.1.0",
+  "type": "core",
+  "interface": "universal",
+  "concurrency": "multi",
+  "category": "wallet",
+  "description": "Runs a Zcash node (Zakura) in-process in pruned or archive mode and serves the wallet its embedded CompactTxStreamer gRPC and JSON-RPC services over Logos IPC.",
+  "author": "Logos Core Team",
+  "main": "zakurad_module_plugin",
+  "codegen": { "impl_header": "zakurad_module_impl.h", "impl_class": "ZakuradModuleImpl" },
+  "dependencies": [],
+  "include": ["LICENSE-MIT.zakura", "LICENSE-APACHE.zakura"],
+  "capabilities": [],
+  "nix": {
+    "packages": { "build": [], "runtime": ["nlohmann_json"] },
+    "external_libraries": [ { "name": "zakurad_c" } ],
+    "cmake": { "extra_include_dirs": ["lib"] }
+  }
+}
