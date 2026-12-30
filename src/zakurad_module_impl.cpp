@@ -18,7 +18,7 @@ const std::pair<const char*, const char*> kUpgradeKeys[] = {
     {"overwinter", "Overwinter"}, {"sapling", "Sapling"}, {"blossom", "Blossom"},
     {"heartwood", "Heartwood"}, {"canopy", "Canopy"}, {"nu5", "NU5"}, {"nu6", "NU6"},
     {"nu6_1", "\"NU6.1\""}, {"nu6_2", "\"NU6.2\""}, {"nu6_3", "\"NU6.3\""},
-    {"nu7", "NU7"}, {"nu8", "NU8"},
+    {"nu7", "NU7"}, {"nu8", "NU8"}, {"nu9", "NU9"},
 };
 
 std::string takeString(const char* s) {
